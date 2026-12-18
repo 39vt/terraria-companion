@@ -4,6 +4,11 @@ small in-game menu for vanilla terraria 1.4.6.2. 78 controls. single-player.
 
 open `terrariacompanion.exe`, connect, then press `insert` in-game.
 
+## preview
+
+<img width="1496" height="947" alt="image" src="https://github.com/user-attachments/assets/44866981-0365-4723-b46b-b378b390d48a" />
+
+
 ## build
 
 requires windows x64, python 3.10, .net framework 4.8, xna 4, visual studio c++ build tools and a windows sdk.
@@ -14,7 +19,7 @@ python -m pip install -r requirements.txt
 .\build_exe.ps1
 ```
 
-output: `dist/terrariacompanion.exe`. no python installation needed to run it.
+output: `dist/terrariacompanion.exe`.
 
 settings and extracted files: `%localappdata%/terrariacompanion`.
 
@@ -23,7 +28,3 @@ settings and extracted files: `%localappdata%/terrariacompanion`.
 ```powershell
 .\scripts\export.ps1
 ```
-
-upload the contents of `github-source` to github. the zip is in `dist`.
-
-terraria, recovered game source, local settings and build output are excluded.
