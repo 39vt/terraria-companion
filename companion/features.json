@@ -1,0 +1,636 @@
+[
+  {
+    "key": "npc_esp",
+    "label": "NPC boxes",
+    "tab": "Visuals",
+    "group": "Entity overlay",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "item_esp",
+    "label": "Dropped item boxes",
+    "tab": "Visuals",
+    "group": "Entity overlay",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "player_esp",
+    "label": "Player box",
+    "tab": "Visuals",
+    "group": "Entity overlay",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "esp_names",
+    "label": "Names and item stacks",
+    "tab": "Visuals",
+    "group": "Entity overlay",
+    "kind": "bool",
+    "default": true
+  },
+  {
+    "key": "esp_health",
+    "label": "Health bars",
+    "tab": "Visuals",
+    "group": "Entity overlay",
+    "kind": "bool",
+    "default": true
+  },
+  {
+    "key": "esp_range",
+    "label": "Range in pixels",
+    "tab": "Visuals",
+    "group": "Entity overlay",
+    "kind": "int",
+    "default": 1200,
+    "min": 200,
+    "max": 4000
+  },
+  {
+    "key": "spelunker",
+    "label": "Spelunker / treasure",
+    "tab": "Visuals",
+    "group": "Vision buffs",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "hunter",
+    "label": "Hunter / creatures",
+    "tab": "Visuals",
+    "group": "Vision buffs",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "dangersense",
+    "label": "Danger sense",
+    "tab": "Visuals",
+    "group": "Vision buffs",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "night_owl",
+    "label": "Night vision",
+    "tab": "Visuals",
+    "group": "Vision buffs",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "shine",
+    "label": "Light aura",
+    "tab": "Visuals",
+    "group": "Vision buffs",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "invisibility",
+    "label": "Invisibility",
+    "tab": "Visuals",
+    "group": "Vision buffs",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "info_accessories",
+    "label": "All information accessories",
+    "tab": "Visuals",
+    "group": "Information",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "god_mode",
+    "label": "Damage immunity",
+    "tab": "Player",
+    "group": "Survival",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "infinite_health",
+    "label": "Refill health",
+    "tab": "Player",
+    "group": "Survival",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "infinite_mana",
+    "label": "Refill mana",
+    "tab": "Player",
+    "group": "Survival",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "infinite_breath",
+    "label": "Refill breath",
+    "tab": "Player",
+    "group": "Survival",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "no_fall_damage",
+    "label": "No fall damage",
+    "tab": "Player",
+    "group": "Survival",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "infinite_flight",
+    "label": "Refill equipped flight",
+    "tab": "Player",
+    "group": "Movement",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "auto_reuse",
+    "label": "Auto reuse weapons",
+    "tab": "Player",
+    "group": "Movement",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "swiftness",
+    "label": "Swiftness buff",
+    "tab": "Player",
+    "group": "Movement",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "featherfall",
+    "label": "Featherfall buff",
+    "tab": "Player",
+    "group": "Movement",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "water_walking",
+    "label": "Water walking buff",
+    "tab": "Player",
+    "group": "Movement",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "gills",
+    "label": "Gills buff",
+    "tab": "Player",
+    "group": "Movement",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "obsidian_skin",
+    "label": "Obsidian skin buff",
+    "tab": "Player",
+    "group": "Movement",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "run_speed",
+    "label": "Run speed (0 = equipment)",
+    "tab": "Player",
+    "group": "Movement",
+    "kind": "float",
+    "default": 0,
+    "min": 0,
+    "max": 30
+  },
+  {
+    "key": "reach",
+    "label": "Extra block reach (0 = equipment)",
+    "tab": "Player",
+    "group": "Building",
+    "kind": "int",
+    "default": 0,
+    "min": 0,
+    "max": 50
+  },
+  {
+    "key": "mining",
+    "label": "Mining buff",
+    "tab": "Player",
+    "group": "Building",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "builder",
+    "label": "Builder buff",
+    "tab": "Player",
+    "group": "Building",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "heal",
+    "label": "Heal now",
+    "tab": "Player",
+    "group": "Actions",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "restore_mana",
+    "label": "Restore mana now",
+    "tab": "Player",
+    "group": "Actions",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "clear_debuffs",
+    "label": "Remove debuffs",
+    "tab": "Player",
+    "group": "Actions",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "teleport_spawn",
+    "label": "Teleport to world spawn",
+    "tab": "Player",
+    "group": "Actions",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "teleport",
+    "label": "Teleport to pixel coordinates",
+    "tab": "Player",
+    "group": "Actions",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "dawn",
+    "label": "Dawn",
+    "tab": "World",
+    "group": "Time",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "noon",
+    "label": "Noon",
+    "tab": "World",
+    "group": "Time",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "dusk",
+    "label": "Dusk",
+    "tab": "World",
+    "group": "Time",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "midnight",
+    "label": "Midnight",
+    "tab": "World",
+    "group": "Time",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "rain_start",
+    "label": "Start rain",
+    "tab": "World",
+    "group": "Weather",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "rain_stop",
+    "label": "Stop rain",
+    "tab": "World",
+    "group": "Weather",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "wind",
+    "label": "Wind direction / strength",
+    "tab": "World",
+    "group": "Weather",
+    "kind": "float",
+    "default": 0,
+    "min": -1,
+    "max": 1
+  },
+  {
+    "key": "spawn_item",
+    "label": "Give item",
+    "tab": "Items",
+    "group": "Item spawner",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "regeneration",
+    "label": "Regeneration",
+    "tab": "Player",
+    "group": "Combat buffs",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "ironskin",
+    "label": "Ironskin",
+    "tab": "Player",
+    "group": "Combat buffs",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "endurance",
+    "label": "Endurance",
+    "tab": "Player",
+    "group": "Combat buffs",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "lifeforce",
+    "label": "Lifeforce",
+    "tab": "Player",
+    "group": "Combat buffs",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "wrath",
+    "label": "Wrath",
+    "tab": "Player",
+    "group": "Combat buffs",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "rage",
+    "label": "Rage",
+    "tab": "Player",
+    "group": "Combat buffs",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "thorns",
+    "label": "Thorns",
+    "tab": "Player",
+    "group": "Combat buffs",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "heartreach",
+    "label": "Heartreach",
+    "tab": "Player",
+    "group": "Combat buffs",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "no_knockback",
+    "label": "Knockback immunity",
+    "tab": "Player",
+    "group": "Abilities",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "fire_walk",
+    "label": "Hot-block protection",
+    "tab": "Player",
+    "group": "Abilities",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "ice_skate",
+    "label": "Ice skating",
+    "tab": "Player",
+    "group": "Abilities",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "climb_walls",
+    "label": "Wall climbing",
+    "tab": "Player",
+    "group": "Abilities",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "flipper",
+    "label": "Swimming / flipper",
+    "tab": "Player",
+    "group": "Abilities",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "reveal_map",
+    "label": "Reveal world map",
+    "tab": "Visuals",
+    "group": "Exploration",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "cursor_teleport",
+    "label": "Teleport with a world click",
+    "tab": "Visuals",
+    "group": "Exploration",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "save_waypoint_1",
+    "label": "Save waypoint 1",
+    "tab": "Player",
+    "group": "Waypoints",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "goto_waypoint_1",
+    "label": "Go to waypoint 1",
+    "tab": "Player",
+    "group": "Waypoints",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "save_waypoint_2",
+    "label": "Save waypoint 2",
+    "tab": "Player",
+    "group": "Waypoints",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "goto_waypoint_2",
+    "label": "Go to waypoint 2",
+    "tab": "Player",
+    "group": "Waypoints",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "save_waypoint_3",
+    "label": "Save waypoint 3",
+    "tab": "Player",
+    "group": "Waypoints",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "goto_waypoint_3",
+    "label": "Go to waypoint 3",
+    "tab": "Player",
+    "group": "Waypoints",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "freeze_time",
+    "label": "Freeze world clock",
+    "tab": "World",
+    "group": "Time",
+    "kind": "bool",
+    "default": false
+  },
+  {
+    "key": "rain_strength",
+    "label": "Rain intensity",
+    "tab": "World",
+    "group": "Weather",
+    "kind": "float",
+    "default": 0,
+    "min": 0,
+    "max": 1
+  },
+  {
+    "key": "blood_moon_start",
+    "label": "Start Blood Moon",
+    "tab": "World",
+    "group": "Events",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "blood_moon_stop",
+    "label": "Stop Blood Moon",
+    "tab": "World",
+    "group": "Events",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "eclipse_start",
+    "label": "Start Solar Eclipse",
+    "tab": "World",
+    "group": "Events",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "eclipse_stop",
+    "label": "Stop Solar Eclipse",
+    "tab": "World",
+    "group": "Events",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "slime_rain_start",
+    "label": "Start Slime Rain",
+    "tab": "World",
+    "group": "Events",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "slime_rain_stop",
+    "label": "Stop Slime Rain",
+    "tab": "World",
+    "group": "Events",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "refill_held_stack",
+    "label": "Refill held item stack",
+    "tab": "Player",
+    "group": "Equipment",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "reforge_legendary",
+    "label": "Legendary held weapon",
+    "tab": "Player",
+    "group": "Equipment",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "reforge_unreal",
+    "label": "Unreal held weapon",
+    "tab": "Player",
+    "group": "Equipment",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "reforge_mythical",
+    "label": "Mythical held weapon",
+    "tab": "Player",
+    "group": "Equipment",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "spawn_npc",
+    "label": "Spawn NPC",
+    "tab": "Items",
+    "group": "Library",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "apply_buff",
+    "label": "Apply selected buff",
+    "tab": "Items",
+    "group": "Library",
+    "kind": "action",
+    "default": false
+  },
+  {
+    "key": "remove_buff",
+    "label": "Remove selected buff",
+    "tab": "Items",
+    "group": "Library",
+    "kind": "action",
+    "default": false
+  }
+]

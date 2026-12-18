@@ -1,0 +1,2786 @@
+[
+  {
+    "id": 1,
+    "name": "BlueSlime"
+  },
+  {
+    "id": 2,
+    "name": "DemonEye"
+  },
+  {
+    "id": 3,
+    "name": "Zombie"
+  },
+  {
+    "id": 4,
+    "name": "EyeofCthulhu"
+  },
+  {
+    "id": 5,
+    "name": "ServantofCthulhu"
+  },
+  {
+    "id": 6,
+    "name": "EaterofSouls"
+  },
+  {
+    "id": 7,
+    "name": "DevourerHead"
+  },
+  {
+    "id": 8,
+    "name": "DevourerBody"
+  },
+  {
+    "id": 9,
+    "name": "DevourerTail"
+  },
+  {
+    "id": 10,
+    "name": "GiantWormHead"
+  },
+  {
+    "id": 11,
+    "name": "GiantWormBody"
+  },
+  {
+    "id": 12,
+    "name": "GiantWormTail"
+  },
+  {
+    "id": 13,
+    "name": "EaterofWorldsHead"
+  },
+  {
+    "id": 14,
+    "name": "EaterofWorldsBody"
+  },
+  {
+    "id": 15,
+    "name": "EaterofWorldsTail"
+  },
+  {
+    "id": 16,
+    "name": "MotherSlime"
+  },
+  {
+    "id": 17,
+    "name": "Merchant"
+  },
+  {
+    "id": 18,
+    "name": "Nurse"
+  },
+  {
+    "id": 19,
+    "name": "ArmsDealer"
+  },
+  {
+    "id": 20,
+    "name": "Dryad"
+  },
+  {
+    "id": 21,
+    "name": "Skeleton"
+  },
+  {
+    "id": 22,
+    "name": "Guide"
+  },
+  {
+    "id": 23,
+    "name": "MeteorHead"
+  },
+  {
+    "id": 24,
+    "name": "FireImp"
+  },
+  {
+    "id": 25,
+    "name": "BurningSphere"
+  },
+  {
+    "id": 26,
+    "name": "GoblinPeon"
+  },
+  {
+    "id": 27,
+    "name": "GoblinThief"
+  },
+  {
+    "id": 28,
+    "name": "GoblinWarrior"
+  },
+  {
+    "id": 29,
+    "name": "GoblinSorcerer"
+  },
+  {
+    "id": 30,
+    "name": "ChaosBall"
+  },
+  {
+    "id": 31,
+    "name": "AngryBones"
+  },
+  {
+    "id": 32,
+    "name": "DarkCaster"
+  },
+  {
+    "id": 33,
+    "name": "WaterSphere"
+  },
+  {
+    "id": 34,
+    "name": "CursedSkull"
+  },
+  {
+    "id": 35,
+    "name": "SkeletronHead"
+  },
+  {
+    "id": 36,
+    "name": "SkeletronHand"
+  },
+  {
+    "id": 37,
+    "name": "OldMan"
+  },
+  {
+    "id": 38,
+    "name": "Demolitionist"
+  },
+  {
+    "id": 39,
+    "name": "BoneSerpentHead"
+  },
+  {
+    "id": 40,
+    "name": "BoneSerpentBody"
+  },
+  {
+    "id": 41,
+    "name": "BoneSerpentTail"
+  },
+  {
+    "id": 42,
+    "name": "Hornet"
+  },
+  {
+    "id": 43,
+    "name": "ManEater"
+  },
+  {
+    "id": 44,
+    "name": "UndeadMiner"
+  },
+  {
+    "id": 45,
+    "name": "Tim"
+  },
+  {
+    "id": 46,
+    "name": "Bunny"
+  },
+  {
+    "id": 47,
+    "name": "CorruptBunny"
+  },
+  {
+    "id": 48,
+    "name": "Harpy"
+  },
+  {
+    "id": 49,
+    "name": "CaveBat"
+  },
+  {
+    "id": 50,
+    "name": "KingSlime"
+  },
+  {
+    "id": 51,
+    "name": "JungleBat"
+  },
+  {
+    "id": 52,
+    "name": "DoctorBones"
+  },
+  {
+    "id": 53,
+    "name": "TheGroom"
+  },
+  {
+    "id": 54,
+    "name": "Clothier"
+  },
+  {
+    "id": 55,
+    "name": "Goldfish"
+  },
+  {
+    "id": 56,
+    "name": "Snatcher"
+  },
+  {
+    "id": 57,
+    "name": "CorruptGoldfish"
+  },
+  {
+    "id": 58,
+    "name": "Piranha"
+  },
+  {
+    "id": 59,
+    "name": "LavaSlime"
+  },
+  {
+    "id": 60,
+    "name": "Hellbat"
+  },
+  {
+    "id": 61,
+    "name": "Vulture"
+  },
+  {
+    "id": 62,
+    "name": "Demon"
+  },
+  {
+    "id": 63,
+    "name": "BlueJellyfish"
+  },
+  {
+    "id": 64,
+    "name": "PinkJellyfish"
+  },
+  {
+    "id": 65,
+    "name": "Shark"
+  },
+  {
+    "id": 66,
+    "name": "VoodooDemon"
+  },
+  {
+    "id": 67,
+    "name": "Crab"
+  },
+  {
+    "id": 68,
+    "name": "DungeonGuardian"
+  },
+  {
+    "id": 69,
+    "name": "Antlion"
+  },
+  {
+    "id": 70,
+    "name": "SpikeBall"
+  },
+  {
+    "id": 71,
+    "name": "DungeonSlime"
+  },
+  {
+    "id": 72,
+    "name": "BlazingWheel"
+  },
+  {
+    "id": 73,
+    "name": "GoblinScout"
+  },
+  {
+    "id": 74,
+    "name": "Bird"
+  },
+  {
+    "id": 75,
+    "name": "Pixie"
+  },
+  {
+    "id": 76,
+    "name": "None2"
+  },
+  {
+    "id": 77,
+    "name": "ArmoredSkeleton"
+  },
+  {
+    "id": 78,
+    "name": "Mummy"
+  },
+  {
+    "id": 79,
+    "name": "DarkMummy"
+  },
+  {
+    "id": 80,
+    "name": "LightMummy"
+  },
+  {
+    "id": 81,
+    "name": "CorruptSlime"
+  },
+  {
+    "id": 82,
+    "name": "Wraith"
+  },
+  {
+    "id": 83,
+    "name": "CursedHammer"
+  },
+  {
+    "id": 84,
+    "name": "EnchantedSword"
+  },
+  {
+    "id": 85,
+    "name": "Mimic"
+  },
+  {
+    "id": 86,
+    "name": "Unicorn"
+  },
+  {
+    "id": 87,
+    "name": "WyvernHead"
+  },
+  {
+    "id": 88,
+    "name": "WyvernLegs"
+  },
+  {
+    "id": 89,
+    "name": "WyvernBody"
+  },
+  {
+    "id": 90,
+    "name": "WyvernBody2"
+  },
+  {
+    "id": 91,
+    "name": "WyvernBody3"
+  },
+  {
+    "id": 92,
+    "name": "WyvernTail"
+  },
+  {
+    "id": 93,
+    "name": "GiantBat"
+  },
+  {
+    "id": 94,
+    "name": "Corruptor"
+  },
+  {
+    "id": 95,
+    "name": "DiggerHead"
+  },
+  {
+    "id": 96,
+    "name": "DiggerBody"
+  },
+  {
+    "id": 97,
+    "name": "DiggerTail"
+  },
+  {
+    "id": 98,
+    "name": "SeekerHead"
+  },
+  {
+    "id": 99,
+    "name": "SeekerBody"
+  },
+  {
+    "id": 100,
+    "name": "SeekerTail"
+  },
+  {
+    "id": 101,
+    "name": "Clinger"
+  },
+  {
+    "id": 102,
+    "name": "AnglerFish"
+  },
+  {
+    "id": 103,
+    "name": "GreenJellyfish"
+  },
+  {
+    "id": 104,
+    "name": "Werewolf"
+  },
+  {
+    "id": 105,
+    "name": "BoundGoblin"
+  },
+  {
+    "id": 106,
+    "name": "BoundWizard"
+  },
+  {
+    "id": 107,
+    "name": "GoblinTinkerer"
+  },
+  {
+    "id": 108,
+    "name": "Wizard"
+  },
+  {
+    "id": 109,
+    "name": "Clown"
+  },
+  {
+    "id": 110,
+    "name": "SkeletonArcher"
+  },
+  {
+    "id": 111,
+    "name": "GoblinArcher"
+  },
+  {
+    "id": 112,
+    "name": "VileSpit"
+  },
+  {
+    "id": 113,
+    "name": "WallofFlesh"
+  },
+  {
+    "id": 114,
+    "name": "WallofFleshEye"
+  },
+  {
+    "id": 115,
+    "name": "TheHungry"
+  },
+  {
+    "id": 116,
+    "name": "TheHungryII"
+  },
+  {
+    "id": 117,
+    "name": "LeechHead"
+  },
+  {
+    "id": 118,
+    "name": "LeechBody"
+  },
+  {
+    "id": 119,
+    "name": "LeechTail"
+  },
+  {
+    "id": 120,
+    "name": "ChaosElemental"
+  },
+  {
+    "id": 121,
+    "name": "Slimer"
+  },
+  {
+    "id": 122,
+    "name": "Gastropod"
+  },
+  {
+    "id": 123,
+    "name": "BoundMechanic"
+  },
+  {
+    "id": 124,
+    "name": "Mechanic"
+  },
+  {
+    "id": 125,
+    "name": "Retinazer"
+  },
+  {
+    "id": 126,
+    "name": "Spazmatism"
+  },
+  {
+    "id": 127,
+    "name": "SkeletronPrime"
+  },
+  {
+    "id": 128,
+    "name": "PrimeCannon"
+  },
+  {
+    "id": 129,
+    "name": "PrimeSaw"
+  },
+  {
+    "id": 130,
+    "name": "PrimeVice"
+  },
+  {
+    "id": 131,
+    "name": "PrimeLaser"
+  },
+  {
+    "id": 132,
+    "name": "BaldZombie"
+  },
+  {
+    "id": 133,
+    "name": "WanderingEye"
+  },
+  {
+    "id": 134,
+    "name": "TheDestroyer"
+  },
+  {
+    "id": 135,
+    "name": "TheDestroyerBody"
+  },
+  {
+    "id": 136,
+    "name": "TheDestroyerTail"
+  },
+  {
+    "id": 137,
+    "name": "IlluminantBat"
+  },
+  {
+    "id": 138,
+    "name": "IlluminantSlime"
+  },
+  {
+    "id": 139,
+    "name": "Probe"
+  },
+  {
+    "id": 140,
+    "name": "PossessedArmor"
+  },
+  {
+    "id": 141,
+    "name": "ToxicSludge"
+  },
+  {
+    "id": 142,
+    "name": "SantaClaus"
+  },
+  {
+    "id": 143,
+    "name": "SnowmanGangsta"
+  },
+  {
+    "id": 144,
+    "name": "MisterStabby"
+  },
+  {
+    "id": 145,
+    "name": "SnowBalla"
+  },
+  {
+    "id": 146,
+    "name": "None3"
+  },
+  {
+    "id": 147,
+    "name": "IceSlime"
+  },
+  {
+    "id": 148,
+    "name": "Penguin"
+  },
+  {
+    "id": 149,
+    "name": "PenguinBlack"
+  },
+  {
+    "id": 150,
+    "name": "IceBat"
+  },
+  {
+    "id": 151,
+    "name": "Lavabat"
+  },
+  {
+    "id": 152,
+    "name": "GiantFlyingFox"
+  },
+  {
+    "id": 153,
+    "name": "GiantTortoise"
+  },
+  {
+    "id": 154,
+    "name": "IceTortoise"
+  },
+  {
+    "id": 155,
+    "name": "Wolf"
+  },
+  {
+    "id": 156,
+    "name": "RedDevil"
+  },
+  {
+    "id": 157,
+    "name": "Arapaima"
+  },
+  {
+    "id": 158,
+    "name": "VampireBat"
+  },
+  {
+    "id": 159,
+    "name": "Vampire"
+  },
+  {
+    "id": 160,
+    "name": "Truffle"
+  },
+  {
+    "id": 161,
+    "name": "ZombieEskimo"
+  },
+  {
+    "id": 162,
+    "name": "Frankenstein"
+  },
+  {
+    "id": 163,
+    "name": "BlackRecluse"
+  },
+  {
+    "id": 164,
+    "name": "WallCreeper"
+  },
+  {
+    "id": 165,
+    "name": "WallCreeperWall"
+  },
+  {
+    "id": 166,
+    "name": "SwampThing"
+  },
+  {
+    "id": 167,
+    "name": "UndeadViking"
+  },
+  {
+    "id": 168,
+    "name": "CorruptPenguin"
+  },
+  {
+    "id": 169,
+    "name": "IceElemental"
+  },
+  {
+    "id": 170,
+    "name": "PigronCorruption"
+  },
+  {
+    "id": 171,
+    "name": "PigronHallow"
+  },
+  {
+    "id": 172,
+    "name": "RuneWizard"
+  },
+  {
+    "id": 173,
+    "name": "Crimera"
+  },
+  {
+    "id": 174,
+    "name": "Herpling"
+  },
+  {
+    "id": 175,
+    "name": "AngryTrapper"
+  },
+  {
+    "id": 176,
+    "name": "MossHornet"
+  },
+  {
+    "id": 177,
+    "name": "Derpling"
+  },
+  {
+    "id": 178,
+    "name": "Steampunker"
+  },
+  {
+    "id": 179,
+    "name": "CrimsonAxe"
+  },
+  {
+    "id": 180,
+    "name": "PigronCrimson"
+  },
+  {
+    "id": 181,
+    "name": "FaceMonster"
+  },
+  {
+    "id": 182,
+    "name": "FloatyGross"
+  },
+  {
+    "id": 183,
+    "name": "Crimslime"
+  },
+  {
+    "id": 184,
+    "name": "SpikedIceSlime"
+  },
+  {
+    "id": 185,
+    "name": "SnowFlinx"
+  },
+  {
+    "id": 186,
+    "name": "PincushionZombie"
+  },
+  {
+    "id": 187,
+    "name": "SlimedZombie"
+  },
+  {
+    "id": 188,
+    "name": "SwampZombie"
+  },
+  {
+    "id": 189,
+    "name": "TwiggyZombie"
+  },
+  {
+    "id": 190,
+    "name": "CataractEye"
+  },
+  {
+    "id": 191,
+    "name": "SleepyEye"
+  },
+  {
+    "id": 192,
+    "name": "DialatedEye"
+  },
+  {
+    "id": 193,
+    "name": "GreenEye"
+  },
+  {
+    "id": 194,
+    "name": "PurpleEye"
+  },
+  {
+    "id": 195,
+    "name": "LostGirl"
+  },
+  {
+    "id": 196,
+    "name": "Nymph"
+  },
+  {
+    "id": 197,
+    "name": "ArmoredViking"
+  },
+  {
+    "id": 198,
+    "name": "Lihzahrd"
+  },
+  {
+    "id": 199,
+    "name": "LihzahrdCrawler"
+  },
+  {
+    "id": 200,
+    "name": "FemaleZombie"
+  },
+  {
+    "id": 201,
+    "name": "HeadacheSkeleton"
+  },
+  {
+    "id": 202,
+    "name": "MisassembledSkeleton"
+  },
+  {
+    "id": 203,
+    "name": "PantlessSkeleton"
+  },
+  {
+    "id": 204,
+    "name": "SpikedJungleSlime"
+  },
+  {
+    "id": 205,
+    "name": "Moth"
+  },
+  {
+    "id": 206,
+    "name": "IcyMerman"
+  },
+  {
+    "id": 207,
+    "name": "DyeTrader"
+  },
+  {
+    "id": 208,
+    "name": "PartyGirl"
+  },
+  {
+    "id": 209,
+    "name": "Cyborg"
+  },
+  {
+    "id": 210,
+    "name": "Bee"
+  },
+  {
+    "id": 211,
+    "name": "BeeSmall"
+  },
+  {
+    "id": 212,
+    "name": "PirateDeckhand"
+  },
+  {
+    "id": 213,
+    "name": "PirateCorsair"
+  },
+  {
+    "id": 214,
+    "name": "PirateDeadeye"
+  },
+  {
+    "id": 215,
+    "name": "PirateCrossbower"
+  },
+  {
+    "id": 216,
+    "name": "PirateCaptain"
+  },
+  {
+    "id": 217,
+    "name": "CochinealBeetle"
+  },
+  {
+    "id": 218,
+    "name": "CyanBeetle"
+  },
+  {
+    "id": 219,
+    "name": "LacBeetle"
+  },
+  {
+    "id": 220,
+    "name": "SeaSnail"
+  },
+  {
+    "id": 221,
+    "name": "Squid"
+  },
+  {
+    "id": 222,
+    "name": "QueenBee"
+  },
+  {
+    "id": 223,
+    "name": "ZombieRaincoat"
+  },
+  {
+    "id": 224,
+    "name": "FlyingFish"
+  },
+  {
+    "id": 225,
+    "name": "UmbrellaSlime"
+  },
+  {
+    "id": 226,
+    "name": "FlyingSnake"
+  },
+  {
+    "id": 227,
+    "name": "Painter"
+  },
+  {
+    "id": 228,
+    "name": "WitchDoctor"
+  },
+  {
+    "id": 229,
+    "name": "Pirate"
+  },
+  {
+    "id": 230,
+    "name": "GoldfishWalker"
+  },
+  {
+    "id": 231,
+    "name": "HornetFatty"
+  },
+  {
+    "id": 232,
+    "name": "HornetHoney"
+  },
+  {
+    "id": 233,
+    "name": "HornetLeafy"
+  },
+  {
+    "id": 234,
+    "name": "HornetSpikey"
+  },
+  {
+    "id": 235,
+    "name": "HornetStingy"
+  },
+  {
+    "id": 236,
+    "name": "JungleCreeper"
+  },
+  {
+    "id": 237,
+    "name": "JungleCreeperWall"
+  },
+  {
+    "id": 238,
+    "name": "BlackRecluseWall"
+  },
+  {
+    "id": 239,
+    "name": "BloodCrawler"
+  },
+  {
+    "id": 240,
+    "name": "BloodCrawlerWall"
+  },
+  {
+    "id": 241,
+    "name": "BloodFeeder"
+  },
+  {
+    "id": 242,
+    "name": "BloodJelly"
+  },
+  {
+    "id": 243,
+    "name": "IceGolem"
+  },
+  {
+    "id": 244,
+    "name": "RainbowSlime"
+  },
+  {
+    "id": 245,
+    "name": "Golem"
+  },
+  {
+    "id": 246,
+    "name": "GolemHead"
+  },
+  {
+    "id": 247,
+    "name": "GolemFistLeft"
+  },
+  {
+    "id": 248,
+    "name": "GolemFistRight"
+  },
+  {
+    "id": 249,
+    "name": "GolemHeadFree"
+  },
+  {
+    "id": 250,
+    "name": "AngryNimbus"
+  },
+  {
+    "id": 251,
+    "name": "Eyezor"
+  },
+  {
+    "id": 252,
+    "name": "Parrot"
+  },
+  {
+    "id": 253,
+    "name": "Reaper"
+  },
+  {
+    "id": 254,
+    "name": "ZombieMushroom"
+  },
+  {
+    "id": 255,
+    "name": "ZombieMushroomHat"
+  },
+  {
+    "id": 256,
+    "name": "FungoFish"
+  },
+  {
+    "id": 257,
+    "name": "AnomuraFungus"
+  },
+  {
+    "id": 258,
+    "name": "MushiLadybug"
+  },
+  {
+    "id": 259,
+    "name": "FungiBulb"
+  },
+  {
+    "id": 260,
+    "name": "GiantFungiBulb"
+  },
+  {
+    "id": 261,
+    "name": "FungiSpore"
+  },
+  {
+    "id": 262,
+    "name": "Plantera"
+  },
+  {
+    "id": 263,
+    "name": "PlanterasHook"
+  },
+  {
+    "id": 264,
+    "name": "PlanterasTentacle"
+  },
+  {
+    "id": 265,
+    "name": "Spore"
+  },
+  {
+    "id": 266,
+    "name": "BrainofCthulhu"
+  },
+  {
+    "id": 267,
+    "name": "Creeper"
+  },
+  {
+    "id": 268,
+    "name": "IchorSticker"
+  },
+  {
+    "id": 269,
+    "name": "RustyArmoredBonesAxe"
+  },
+  {
+    "id": 270,
+    "name": "RustyArmoredBonesFlail"
+  },
+  {
+    "id": 271,
+    "name": "RustyArmoredBonesSword"
+  },
+  {
+    "id": 272,
+    "name": "RustyArmoredBonesSwordNoArmor"
+  },
+  {
+    "id": 273,
+    "name": "BlueArmoredBones"
+  },
+  {
+    "id": 274,
+    "name": "BlueArmoredBonesMace"
+  },
+  {
+    "id": 275,
+    "name": "BlueArmoredBonesNoPants"
+  },
+  {
+    "id": 276,
+    "name": "BlueArmoredBonesSword"
+  },
+  {
+    "id": 277,
+    "name": "HellArmoredBones"
+  },
+  {
+    "id": 278,
+    "name": "HellArmoredBonesSpikeShield"
+  },
+  {
+    "id": 279,
+    "name": "HellArmoredBonesMace"
+  },
+  {
+    "id": 280,
+    "name": "HellArmoredBonesSword"
+  },
+  {
+    "id": 281,
+    "name": "RaggedCaster"
+  },
+  {
+    "id": 282,
+    "name": "RaggedCasterOpenCoat"
+  },
+  {
+    "id": 283,
+    "name": "Necromancer"
+  },
+  {
+    "id": 284,
+    "name": "NecromancerArmored"
+  },
+  {
+    "id": 285,
+    "name": "DiabolistRed"
+  },
+  {
+    "id": 286,
+    "name": "DiabolistWhite"
+  },
+  {
+    "id": 287,
+    "name": "BoneLee"
+  },
+  {
+    "id": 288,
+    "name": "DungeonSpirit"
+  },
+  {
+    "id": 289,
+    "name": "GiantCursedSkull"
+  },
+  {
+    "id": 290,
+    "name": "Paladin"
+  },
+  {
+    "id": 291,
+    "name": "SkeletonSniper"
+  },
+  {
+    "id": 292,
+    "name": "TacticalSkeleton"
+  },
+  {
+    "id": 293,
+    "name": "SkeletonCommando"
+  },
+  {
+    "id": 294,
+    "name": "AngryBonesBig"
+  },
+  {
+    "id": 295,
+    "name": "AngryBonesBigMuscle"
+  },
+  {
+    "id": 296,
+    "name": "AngryBonesBigHelmet"
+  },
+  {
+    "id": 297,
+    "name": "BirdBlue"
+  },
+  {
+    "id": 298,
+    "name": "BirdRed"
+  },
+  {
+    "id": 299,
+    "name": "Squirrel"
+  },
+  {
+    "id": 300,
+    "name": "Mouse"
+  },
+  {
+    "id": 301,
+    "name": "Raven"
+  },
+  {
+    "id": 302,
+    "name": "SlimeMasked"
+  },
+  {
+    "id": 303,
+    "name": "BunnySlimed"
+  },
+  {
+    "id": 304,
+    "name": "HoppinJack"
+  },
+  {
+    "id": 305,
+    "name": "Scarecrow1"
+  },
+  {
+    "id": 306,
+    "name": "Scarecrow2"
+  },
+  {
+    "id": 307,
+    "name": "Scarecrow3"
+  },
+  {
+    "id": 308,
+    "name": "Scarecrow4"
+  },
+  {
+    "id": 309,
+    "name": "Scarecrow5"
+  },
+  {
+    "id": 310,
+    "name": "Scarecrow6"
+  },
+  {
+    "id": 311,
+    "name": "Scarecrow7"
+  },
+  {
+    "id": 312,
+    "name": "Scarecrow8"
+  },
+  {
+    "id": 313,
+    "name": "Scarecrow9"
+  },
+  {
+    "id": 314,
+    "name": "Scarecrow10"
+  },
+  {
+    "id": 315,
+    "name": "HeadlessHorseman"
+  },
+  {
+    "id": 316,
+    "name": "Ghost"
+  },
+  {
+    "id": 317,
+    "name": "DemonEyeOwl"
+  },
+  {
+    "id": 318,
+    "name": "DemonEyeSpaceship"
+  },
+  {
+    "id": 319,
+    "name": "ZombieDoctor"
+  },
+  {
+    "id": 320,
+    "name": "ZombieSuperman"
+  },
+  {
+    "id": 321,
+    "name": "ZombiePixie"
+  },
+  {
+    "id": 322,
+    "name": "SkeletonTopHat"
+  },
+  {
+    "id": 323,
+    "name": "SkeletonAstonaut"
+  },
+  {
+    "id": 324,
+    "name": "SkeletonAlien"
+  },
+  {
+    "id": 325,
+    "name": "MourningWood"
+  },
+  {
+    "id": 326,
+    "name": "Splinterling"
+  },
+  {
+    "id": 327,
+    "name": "Pumpking"
+  },
+  {
+    "id": 328,
+    "name": "PumpkingBlade"
+  },
+  {
+    "id": 329,
+    "name": "Hellhound"
+  },
+  {
+    "id": 330,
+    "name": "Poltergeist"
+  },
+  {
+    "id": 331,
+    "name": "ZombieXmas"
+  },
+  {
+    "id": 332,
+    "name": "ZombieSweater"
+  },
+  {
+    "id": 333,
+    "name": "SlimeRibbonWhite"
+  },
+  {
+    "id": 334,
+    "name": "SlimeRibbonYellow"
+  },
+  {
+    "id": 335,
+    "name": "SlimeRibbonGreen"
+  },
+  {
+    "id": 336,
+    "name": "SlimeRibbonRed"
+  },
+  {
+    "id": 337,
+    "name": "BunnyXmas"
+  },
+  {
+    "id": 338,
+    "name": "ZombieElf"
+  },
+  {
+    "id": 339,
+    "name": "ZombieElfBeard"
+  },
+  {
+    "id": 340,
+    "name": "ZombieElfGirl"
+  },
+  {
+    "id": 341,
+    "name": "PresentMimic"
+  },
+  {
+    "id": 342,
+    "name": "GingerbreadMan"
+  },
+  {
+    "id": 343,
+    "name": "Yeti"
+  },
+  {
+    "id": 344,
+    "name": "Everscream"
+  },
+  {
+    "id": 345,
+    "name": "IceQueen"
+  },
+  {
+    "id": 346,
+    "name": "SantaNK1"
+  },
+  {
+    "id": 347,
+    "name": "ElfCopter"
+  },
+  {
+    "id": 348,
+    "name": "Nutcracker"
+  },
+  {
+    "id": 349,
+    "name": "NutcrackerSpinning"
+  },
+  {
+    "id": 350,
+    "name": "ElfArcher"
+  },
+  {
+    "id": 351,
+    "name": "Krampus"
+  },
+  {
+    "id": 352,
+    "name": "Flocko"
+  },
+  {
+    "id": 353,
+    "name": "Stylist"
+  },
+  {
+    "id": 354,
+    "name": "WebbedStylist"
+  },
+  {
+    "id": 355,
+    "name": "Firefly"
+  },
+  {
+    "id": 356,
+    "name": "Butterfly"
+  },
+  {
+    "id": 357,
+    "name": "Worm"
+  },
+  {
+    "id": 358,
+    "name": "LightningBug"
+  },
+  {
+    "id": 359,
+    "name": "Snail"
+  },
+  {
+    "id": 360,
+    "name": "GlowingSnail"
+  },
+  {
+    "id": 361,
+    "name": "Frog"
+  },
+  {
+    "id": 362,
+    "name": "Duck"
+  },
+  {
+    "id": 363,
+    "name": "Duck2"
+  },
+  {
+    "id": 364,
+    "name": "DuckWhite"
+  },
+  {
+    "id": 365,
+    "name": "DuckWhite2"
+  },
+  {
+    "id": 366,
+    "name": "ScorpionBlack"
+  },
+  {
+    "id": 367,
+    "name": "Scorpion"
+  },
+  {
+    "id": 368,
+    "name": "TravellingMerchant"
+  },
+  {
+    "id": 369,
+    "name": "Angler"
+  },
+  {
+    "id": 370,
+    "name": "DukeFishron"
+  },
+  {
+    "id": 371,
+    "name": "DetonatingBubble"
+  },
+  {
+    "id": 372,
+    "name": "Sharkron"
+  },
+  {
+    "id": 373,
+    "name": "Sharkron2"
+  },
+  {
+    "id": 374,
+    "name": "TruffleWorm"
+  },
+  {
+    "id": 375,
+    "name": "TruffleWormDigger"
+  },
+  {
+    "id": 376,
+    "name": "SleepingAngler"
+  },
+  {
+    "id": 377,
+    "name": "Grasshopper"
+  },
+  {
+    "id": 378,
+    "name": "ChatteringTeethBomb"
+  },
+  {
+    "id": 379,
+    "name": "CultistArcherBlue"
+  },
+  {
+    "id": 380,
+    "name": "CultistArcherWhite"
+  },
+  {
+    "id": 381,
+    "name": "BrainScrambler"
+  },
+  {
+    "id": 382,
+    "name": "RayGunner"
+  },
+  {
+    "id": 383,
+    "name": "MartianOfficer"
+  },
+  {
+    "id": 384,
+    "name": "ForceBubble"
+  },
+  {
+    "id": 385,
+    "name": "GrayGrunt"
+  },
+  {
+    "id": 386,
+    "name": "MartianEngineer"
+  },
+  {
+    "id": 387,
+    "name": "MartianTurret"
+  },
+  {
+    "id": 388,
+    "name": "MartianDrone"
+  },
+  {
+    "id": 389,
+    "name": "GigaZapper"
+  },
+  {
+    "id": 390,
+    "name": "ScutlixRider"
+  },
+  {
+    "id": 391,
+    "name": "Scutlix"
+  },
+  {
+    "id": 392,
+    "name": "MartianSaucer"
+  },
+  {
+    "id": 393,
+    "name": "MartianSaucerTurret"
+  },
+  {
+    "id": 394,
+    "name": "MartianSaucerCannon"
+  },
+  {
+    "id": 395,
+    "name": "MartianSaucerCore"
+  },
+  {
+    "id": 396,
+    "name": "MoonLordHead"
+  },
+  {
+    "id": 397,
+    "name": "MoonLordHand"
+  },
+  {
+    "id": 398,
+    "name": "MoonLordCore"
+  },
+  {
+    "id": 399,
+    "name": "MartianProbe"
+  },
+  {
+    "id": 400,
+    "name": "MoonLordFreeEye"
+  },
+  {
+    "id": 401,
+    "name": "MoonLordLeechBlob"
+  },
+  {
+    "id": 402,
+    "name": "StardustWormHead"
+  },
+  {
+    "id": 403,
+    "name": "StardustWormBody"
+  },
+  {
+    "id": 404,
+    "name": "StardustWormTail"
+  },
+  {
+    "id": 405,
+    "name": "StardustCellBig"
+  },
+  {
+    "id": 406,
+    "name": "StardustCellSmall"
+  },
+  {
+    "id": 407,
+    "name": "StardustJellyfishBig"
+  },
+  {
+    "id": 408,
+    "name": "StardustJellyfishSmall"
+  },
+  {
+    "id": 409,
+    "name": "StardustSpiderBig"
+  },
+  {
+    "id": 410,
+    "name": "StardustSpiderSmall"
+  },
+  {
+    "id": 411,
+    "name": "StardustSoldier"
+  },
+  {
+    "id": 412,
+    "name": "SolarCrawltipedeHead"
+  },
+  {
+    "id": 413,
+    "name": "SolarCrawltipedeBody"
+  },
+  {
+    "id": 414,
+    "name": "SolarCrawltipedeTail"
+  },
+  {
+    "id": 415,
+    "name": "SolarDrakomire"
+  },
+  {
+    "id": 416,
+    "name": "SolarDrakomireRider"
+  },
+  {
+    "id": 417,
+    "name": "SolarSroller"
+  },
+  {
+    "id": 418,
+    "name": "SolarCorite"
+  },
+  {
+    "id": 419,
+    "name": "SolarSolenian"
+  },
+  {
+    "id": 420,
+    "name": "NebulaBrain"
+  },
+  {
+    "id": 421,
+    "name": "NebulaHeadcrab"
+  },
+  {
+    "id": 423,
+    "name": "NebulaBeast"
+  },
+  {
+    "id": 424,
+    "name": "NebulaSoldier"
+  },
+  {
+    "id": 425,
+    "name": "VortexRifleman"
+  },
+  {
+    "id": 426,
+    "name": "VortexHornetQueen"
+  },
+  {
+    "id": 427,
+    "name": "VortexHornet"
+  },
+  {
+    "id": 428,
+    "name": "VortexLarva"
+  },
+  {
+    "id": 429,
+    "name": "VortexSoldier"
+  },
+  {
+    "id": 430,
+    "name": "ArmedZombie"
+  },
+  {
+    "id": 431,
+    "name": "ArmedZombieEskimo"
+  },
+  {
+    "id": 432,
+    "name": "ArmedZombiePincussion"
+  },
+  {
+    "id": 433,
+    "name": "ArmedZombieSlimed"
+  },
+  {
+    "id": 434,
+    "name": "ArmedZombieSwamp"
+  },
+  {
+    "id": 435,
+    "name": "ArmedZombieTwiggy"
+  },
+  {
+    "id": 436,
+    "name": "ArmedZombieCenx"
+  },
+  {
+    "id": 437,
+    "name": "CultistTablet"
+  },
+  {
+    "id": 438,
+    "name": "CultistDevote"
+  },
+  {
+    "id": 439,
+    "name": "CultistBoss"
+  },
+  {
+    "id": 440,
+    "name": "CultistBossClone"
+  },
+  {
+    "id": 442,
+    "name": "GoldBird"
+  },
+  {
+    "id": 443,
+    "name": "GoldBunny"
+  },
+  {
+    "id": 444,
+    "name": "GoldButterfly"
+  },
+  {
+    "id": 445,
+    "name": "GoldFrog"
+  },
+  {
+    "id": 446,
+    "name": "GoldGrasshopper"
+  },
+  {
+    "id": 447,
+    "name": "GoldMouse"
+  },
+  {
+    "id": 448,
+    "name": "GoldWorm"
+  },
+  {
+    "id": 449,
+    "name": "BoneThrowingSkeleton"
+  },
+  {
+    "id": 450,
+    "name": "BoneThrowingSkeleton2"
+  },
+  {
+    "id": 451,
+    "name": "BoneThrowingSkeleton3"
+  },
+  {
+    "id": 452,
+    "name": "BoneThrowingSkeleton4"
+  },
+  {
+    "id": 453,
+    "name": "SkeletonMerchant"
+  },
+  {
+    "id": 454,
+    "name": "CultistDragonHead"
+  },
+  {
+    "id": 455,
+    "name": "CultistDragonBody1"
+  },
+  {
+    "id": 456,
+    "name": "CultistDragonBody2"
+  },
+  {
+    "id": 457,
+    "name": "CultistDragonBody3"
+  },
+  {
+    "id": 458,
+    "name": "CultistDragonBody4"
+  },
+  {
+    "id": 459,
+    "name": "CultistDragonTail"
+  },
+  {
+    "id": 460,
+    "name": "Butcher"
+  },
+  {
+    "id": 461,
+    "name": "CreatureFromTheDeep"
+  },
+  {
+    "id": 462,
+    "name": "Fritz"
+  },
+  {
+    "id": 463,
+    "name": "Nailhead"
+  },
+  {
+    "id": 464,
+    "name": "CrimsonBunny"
+  },
+  {
+    "id": 465,
+    "name": "CrimsonGoldfish"
+  },
+  {
+    "id": 466,
+    "name": "Psycho"
+  },
+  {
+    "id": 467,
+    "name": "DeadlySphere"
+  },
+  {
+    "id": 468,
+    "name": "DrManFly"
+  },
+  {
+    "id": 469,
+    "name": "ThePossessed"
+  },
+  {
+    "id": 470,
+    "name": "CrimsonPenguin"
+  },
+  {
+    "id": 471,
+    "name": "GoblinSummoner"
+  },
+  {
+    "id": 472,
+    "name": "ShadowFlameApparition"
+  },
+  {
+    "id": 473,
+    "name": "BigMimicCorruption"
+  },
+  {
+    "id": 474,
+    "name": "BigMimicCrimson"
+  },
+  {
+    "id": 475,
+    "name": "BigMimicHallow"
+  },
+  {
+    "id": 476,
+    "name": "BigMimicJungle"
+  },
+  {
+    "id": 477,
+    "name": "Mothron"
+  },
+  {
+    "id": 478,
+    "name": "MothronEgg"
+  },
+  {
+    "id": 479,
+    "name": "MothronSpawn"
+  },
+  {
+    "id": 480,
+    "name": "Medusa"
+  },
+  {
+    "id": 481,
+    "name": "GreekSkeleton"
+  },
+  {
+    "id": 482,
+    "name": "GraniteGolem"
+  },
+  {
+    "id": 483,
+    "name": "GraniteFlyer"
+  },
+  {
+    "id": 484,
+    "name": "EnchantedNightcrawler"
+  },
+  {
+    "id": 485,
+    "name": "Grubby"
+  },
+  {
+    "id": 486,
+    "name": "Sluggy"
+  },
+  {
+    "id": 487,
+    "name": "Buggy"
+  },
+  {
+    "id": 488,
+    "name": "TargetDummy"
+  },
+  {
+    "id": 489,
+    "name": "BloodZombie"
+  },
+  {
+    "id": 490,
+    "name": "Drippler"
+  },
+  {
+    "id": 491,
+    "name": "PirateShip"
+  },
+  {
+    "id": 492,
+    "name": "PirateShipCannon"
+  },
+  {
+    "id": 493,
+    "name": "LunarTowerStardust"
+  },
+  {
+    "id": 494,
+    "name": "Crawdad"
+  },
+  {
+    "id": 495,
+    "name": "Crawdad2"
+  },
+  {
+    "id": 496,
+    "name": "GiantShelly"
+  },
+  {
+    "id": 497,
+    "name": "GiantShelly2"
+  },
+  {
+    "id": 498,
+    "name": "Salamander"
+  },
+  {
+    "id": 499,
+    "name": "Salamander2"
+  },
+  {
+    "id": 500,
+    "name": "Salamander3"
+  },
+  {
+    "id": 501,
+    "name": "Salamander4"
+  },
+  {
+    "id": 502,
+    "name": "Salamander5"
+  },
+  {
+    "id": 503,
+    "name": "Salamander6"
+  },
+  {
+    "id": 504,
+    "name": "Salamander7"
+  },
+  {
+    "id": 505,
+    "name": "Salamander8"
+  },
+  {
+    "id": 506,
+    "name": "Salamander9"
+  },
+  {
+    "id": 507,
+    "name": "LunarTowerNebula"
+  },
+  {
+    "id": 422,
+    "name": "LunarTowerVortex"
+  },
+  {
+    "id": 441,
+    "name": "TaxCollector"
+  },
+  {
+    "id": 508,
+    "name": "GiantWalkingAntlion"
+  },
+  {
+    "id": 509,
+    "name": "GiantFlyingAntlion"
+  },
+  {
+    "id": 510,
+    "name": "DuneSplicerHead"
+  },
+  {
+    "id": 511,
+    "name": "DuneSplicerBody"
+  },
+  {
+    "id": 512,
+    "name": "DuneSplicerTail"
+  },
+  {
+    "id": 513,
+    "name": "TombCrawlerHead"
+  },
+  {
+    "id": 514,
+    "name": "TombCrawlerBody"
+  },
+  {
+    "id": 515,
+    "name": "TombCrawlerTail"
+  },
+  {
+    "id": 516,
+    "name": "SolarFlare"
+  },
+  {
+    "id": 517,
+    "name": "LunarTowerSolar"
+  },
+  {
+    "id": 518,
+    "name": "SolarSpearman"
+  },
+  {
+    "id": 519,
+    "name": "SolarGoop"
+  },
+  {
+    "id": 520,
+    "name": "MartianWalker"
+  },
+  {
+    "id": 521,
+    "name": "AncientCultistSquidhead"
+  },
+  {
+    "id": 522,
+    "name": "AncientLight"
+  },
+  {
+    "id": 523,
+    "name": "AncientDoom"
+  },
+  {
+    "id": 524,
+    "name": "DesertGhoul"
+  },
+  {
+    "id": 525,
+    "name": "DesertGhoulCorruption"
+  },
+  {
+    "id": 526,
+    "name": "DesertGhoulCrimson"
+  },
+  {
+    "id": 527,
+    "name": "DesertGhoulHallow"
+  },
+  {
+    "id": 528,
+    "name": "DesertLamiaLight"
+  },
+  {
+    "id": 529,
+    "name": "DesertLamiaDark"
+  },
+  {
+    "id": 530,
+    "name": "DesertScorpionWalk"
+  },
+  {
+    "id": 531,
+    "name": "DesertScorpionWall"
+  },
+  {
+    "id": 532,
+    "name": "DesertBeast"
+  },
+  {
+    "id": 533,
+    "name": "DesertDjinn"
+  },
+  {
+    "id": 534,
+    "name": "DemonTaxCollector"
+  },
+  {
+    "id": 535,
+    "name": "SlimeSpiked"
+  },
+  {
+    "id": 536,
+    "name": "TheBride"
+  },
+  {
+    "id": 537,
+    "name": "SandSlime"
+  },
+  {
+    "id": 538,
+    "name": "SquirrelRed"
+  },
+  {
+    "id": 539,
+    "name": "SquirrelGold"
+  },
+  {
+    "id": 540,
+    "name": "PartyBunny"
+  },
+  {
+    "id": 541,
+    "name": "SandElemental"
+  },
+  {
+    "id": 542,
+    "name": "SandShark"
+  },
+  {
+    "id": 543,
+    "name": "SandsharkCorrupt"
+  },
+  {
+    "id": 544,
+    "name": "SandsharkCrimson"
+  },
+  {
+    "id": 545,
+    "name": "SandsharkHallow"
+  },
+  {
+    "id": 546,
+    "name": "Tumbleweed"
+  },
+  {
+    "id": 547,
+    "name": "DD2AttackerTest"
+  },
+  {
+    "id": 548,
+    "name": "DD2EterniaCrystal"
+  },
+  {
+    "id": 549,
+    "name": "DD2LanePortal"
+  },
+  {
+    "id": 550,
+    "name": "DD2Bartender"
+  },
+  {
+    "id": 551,
+    "name": "DD2Betsy"
+  },
+  {
+    "id": 552,
+    "name": "DD2GoblinT1"
+  },
+  {
+    "id": 553,
+    "name": "DD2GoblinT2"
+  },
+  {
+    "id": 554,
+    "name": "DD2GoblinT3"
+  },
+  {
+    "id": 555,
+    "name": "DD2GoblinBomberT1"
+  },
+  {
+    "id": 556,
+    "name": "DD2GoblinBomberT2"
+  },
+  {
+    "id": 557,
+    "name": "DD2GoblinBomberT3"
+  },
+  {
+    "id": 558,
+    "name": "DD2WyvernT1"
+  },
+  {
+    "id": 559,
+    "name": "DD2WyvernT2"
+  },
+  {
+    "id": 560,
+    "name": "DD2WyvernT3"
+  },
+  {
+    "id": 561,
+    "name": "DD2JavelinstT1"
+  },
+  {
+    "id": 562,
+    "name": "DD2JavelinstT2"
+  },
+  {
+    "id": 563,
+    "name": "DD2JavelinstT3"
+  },
+  {
+    "id": 564,
+    "name": "DD2DarkMageT1"
+  },
+  {
+    "id": 565,
+    "name": "DD2DarkMageT3"
+  },
+  {
+    "id": 566,
+    "name": "DD2SkeletonT1"
+  },
+  {
+    "id": 567,
+    "name": "DD2SkeletonT3"
+  },
+  {
+    "id": 568,
+    "name": "DD2WitherBeastT2"
+  },
+  {
+    "id": 569,
+    "name": "DD2WitherBeastT3"
+  },
+  {
+    "id": 570,
+    "name": "DD2DrakinT2"
+  },
+  {
+    "id": 571,
+    "name": "DD2DrakinT3"
+  },
+  {
+    "id": 572,
+    "name": "DD2KoboldWalkerT2"
+  },
+  {
+    "id": 573,
+    "name": "DD2KoboldWalkerT3"
+  },
+  {
+    "id": 574,
+    "name": "DD2KoboldFlyerT2"
+  },
+  {
+    "id": 575,
+    "name": "DD2KoboldFlyerT3"
+  },
+  {
+    "id": 576,
+    "name": "DD2OgreT2"
+  },
+  {
+    "id": 577,
+    "name": "DD2OgreT3"
+  },
+  {
+    "id": 578,
+    "name": "DD2LightningBugT3"
+  },
+  {
+    "id": 579,
+    "name": "BartenderUnconscious"
+  },
+  {
+    "id": 580,
+    "name": "WalkingAntlion"
+  },
+  {
+    "id": 581,
+    "name": "FlyingAntlion"
+  },
+  {
+    "id": 582,
+    "name": "LarvaeAntlion"
+  },
+  {
+    "id": 583,
+    "name": "FairyCritterPink"
+  },
+  {
+    "id": 584,
+    "name": "FairyCritterGreen"
+  },
+  {
+    "id": 585,
+    "name": "FairyCritterBlue"
+  },
+  {
+    "id": 586,
+    "name": "ZombieMerman"
+  },
+  {
+    "id": 587,
+    "name": "EyeballFlyingFish"
+  },
+  {
+    "id": 588,
+    "name": "Golfer"
+  },
+  {
+    "id": 589,
+    "name": "GolferRescue"
+  },
+  {
+    "id": 590,
+    "name": "TorchZombie"
+  },
+  {
+    "id": 591,
+    "name": "ArmedTorchZombie"
+  },
+  {
+    "id": 592,
+    "name": "GoldGoldfish"
+  },
+  {
+    "id": 593,
+    "name": "GoldGoldfishWalker"
+  },
+  {
+    "id": 594,
+    "name": "WindyBalloon"
+  },
+  {
+    "id": 595,
+    "name": "BlackDragonfly"
+  },
+  {
+    "id": 596,
+    "name": "BlueDragonfly"
+  },
+  {
+    "id": 597,
+    "name": "GreenDragonfly"
+  },
+  {
+    "id": 598,
+    "name": "OrangeDragonfly"
+  },
+  {
+    "id": 599,
+    "name": "RedDragonfly"
+  },
+  {
+    "id": 600,
+    "name": "YellowDragonfly"
+  },
+  {
+    "id": 601,
+    "name": "GoldDragonfly"
+  },
+  {
+    "id": 602,
+    "name": "Seagull"
+  },
+  {
+    "id": 603,
+    "name": "Seagull2"
+  },
+  {
+    "id": 604,
+    "name": "LadyBug"
+  },
+  {
+    "id": 605,
+    "name": "GoldLadyBug"
+  },
+  {
+    "id": 606,
+    "name": "Maggot"
+  },
+  {
+    "id": 607,
+    "name": "Pupfish"
+  },
+  {
+    "id": 608,
+    "name": "Grebe"
+  },
+  {
+    "id": 609,
+    "name": "Grebe2"
+  },
+  {
+    "id": 610,
+    "name": "Rat"
+  },
+  {
+    "id": 611,
+    "name": "Owl"
+  },
+  {
+    "id": 612,
+    "name": "WaterStrider"
+  },
+  {
+    "id": 613,
+    "name": "GoldWaterStrider"
+  },
+  {
+    "id": 614,
+    "name": "ExplosiveBunny"
+  },
+  {
+    "id": 615,
+    "name": "Dolphin"
+  },
+  {
+    "id": 616,
+    "name": "Turtle"
+  },
+  {
+    "id": 617,
+    "name": "TurtleJungle"
+  },
+  {
+    "id": 618,
+    "name": "BloodNautilus"
+  },
+  {
+    "id": 619,
+    "name": "BloodSquid"
+  },
+  {
+    "id": 620,
+    "name": "GoblinShark"
+  },
+  {
+    "id": 621,
+    "name": "BloodEelHead"
+  },
+  {
+    "id": 622,
+    "name": "BloodEelBody"
+  },
+  {
+    "id": 623,
+    "name": "BloodEelTail"
+  },
+  {
+    "id": 624,
+    "name": "Gnome"
+  },
+  {
+    "id": 625,
+    "name": "SeaTurtle"
+  },
+  {
+    "id": 626,
+    "name": "Seahorse"
+  },
+  {
+    "id": 627,
+    "name": "GoldSeahorse"
+  },
+  {
+    "id": 628,
+    "name": "Dandelion"
+  },
+  {
+    "id": 629,
+    "name": "IceMimic"
+  },
+  {
+    "id": 630,
+    "name": "BloodMummy"
+  },
+  {
+    "id": 631,
+    "name": "RockGolem"
+  },
+  {
+    "id": 632,
+    "name": "MaggotZombie"
+  },
+  {
+    "id": 633,
+    "name": "BestiaryGirl"
+  },
+  {
+    "id": 634,
+    "name": "SporeBat"
+  },
+  {
+    "id": 635,
+    "name": "SporeSkeleton"
+  },
+  {
+    "id": 636,
+    "name": "HallowBoss"
+  },
+  {
+    "id": 637,
+    "name": "TownCat"
+  },
+  {
+    "id": 638,
+    "name": "TownDog"
+  },
+  {
+    "id": 639,
+    "name": "GemSquirrelAmethyst"
+  },
+  {
+    "id": 640,
+    "name": "GemSquirrelTopaz"
+  },
+  {
+    "id": 641,
+    "name": "GemSquirrelSapphire"
+  },
+  {
+    "id": 642,
+    "name": "GemSquirrelEmerald"
+  },
+  {
+    "id": 643,
+    "name": "GemSquirrelRuby"
+  },
+  {
+    "id": 644,
+    "name": "GemSquirrelDiamond"
+  },
+  {
+    "id": 645,
+    "name": "GemSquirrelAmber"
+  },
+  {
+    "id": 646,
+    "name": "GemBunnyAmethyst"
+  },
+  {
+    "id": 647,
+    "name": "GemBunnyTopaz"
+  },
+  {
+    "id": 648,
+    "name": "GemBunnySapphire"
+  },
+  {
+    "id": 649,
+    "name": "GemBunnyEmerald"
+  },
+  {
+    "id": 650,
+    "name": "GemBunnyRuby"
+  },
+  {
+    "id": 651,
+    "name": "GemBunnyDiamond"
+  },
+  {
+    "id": 652,
+    "name": "GemBunnyAmber"
+  },
+  {
+    "id": 653,
+    "name": "HellButterfly"
+  },
+  {
+    "id": 654,
+    "name": "Lavafly"
+  },
+  {
+    "id": 655,
+    "name": "MagmaSnail"
+  },
+  {
+    "id": 656,
+    "name": "TownBunny"
+  },
+  {
+    "id": 657,
+    "name": "QueenSlimeBoss"
+  },
+  {
+    "id": 658,
+    "name": "QueenSlimeMinionBlue"
+  },
+  {
+    "id": 659,
+    "name": "QueenSlimeMinionPink"
+  },
+  {
+    "id": 660,
+    "name": "QueenSlimeMinionPurple"
+  },
+  {
+    "id": 661,
+    "name": "EmpressButterfly"
+  },
+  {
+    "id": 662,
+    "name": "PirateGhost"
+  },
+  {
+    "id": 663,
+    "name": "Princess"
+  },
+  {
+    "id": 664,
+    "name": "TorchGod"
+  },
+  {
+    "id": 665,
+    "name": "ChaosBallTim"
+  },
+  {
+    "id": 666,
+    "name": "VileSpitEaterOfWorlds"
+  },
+  {
+    "id": 667,
+    "name": "GoldenSlime"
+  },
+  {
+    "id": 668,
+    "name": "Deerclops"
+  },
+  {
+    "id": 669,
+    "name": "Stinkbug"
+  },
+  {
+    "id": 670,
+    "name": "TownSlimeBlue"
+  },
+  {
+    "id": 671,
+    "name": "ScarletMacaw"
+  },
+  {
+    "id": 672,
+    "name": "BlueMacaw"
+  },
+  {
+    "id": 673,
+    "name": "Toucan"
+  },
+  {
+    "id": 674,
+    "name": "YellowCockatiel"
+  },
+  {
+    "id": 675,
+    "name": "GrayCockatiel"
+  },
+  {
+    "id": 676,
+    "name": "ShimmerSlime"
+  },
+  {
+    "id": 677,
+    "name": "Shimmerfly"
+  },
+  {
+    "id": 678,
+    "name": "TownSlimeGreen"
+  },
+  {
+    "id": 679,
+    "name": "TownSlimeOld"
+  },
+  {
+    "id": 680,
+    "name": "TownSlimePurple"
+  },
+  {
+    "id": 681,
+    "name": "TownSlimeRainbow"
+  },
+  {
+    "id": 682,
+    "name": "TownSlimeRed"
+  },
+  {
+    "id": 683,
+    "name": "TownSlimeYellow"
+  },
+  {
+    "id": 684,
+    "name": "TownSlimeCopper"
+  },
+  {
+    "id": 685,
+    "name": "BoundTownSlimeOld"
+  },
+  {
+    "id": 686,
+    "name": "BoundTownSlimePurple"
+  },
+  {
+    "id": 687,
+    "name": "BoundTownSlimeYellow"
+  },
+  {
+    "id": 688,
+    "name": "Pufferfish"
+  },
+  {
+    "id": 689,
+    "name": "OwlMimic"
+  },
+  {
+    "id": 690,
+    "name": "StatueMimic"
+  },
+  {
+    "id": 691,
+    "name": "MossZombie"
+  },
+  {
+    "id": 692,
+    "name": "Orca"
+  },
+  {
+    "id": 693,
+    "name": "LibrarianSkeleton"
+  },
+  {
+    "id": 694,
+    "name": "WaterBoltMimic"
+  },
+  {
+    "id": 695,
+    "name": "PalworldCattivaDistressed"
+  },
+  {
+    "id": 696,
+    "name": "PalworldFoxsparksDistressed"
+  }
+]

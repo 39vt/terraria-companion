@@ -1,0 +1,1602 @@
+[
+  {
+    "id": 1,
+    "name": "ObsidianSkin"
+  },
+  {
+    "id": 2,
+    "name": "Regeneration"
+  },
+  {
+    "id": 3,
+    "name": "Swiftness"
+  },
+  {
+    "id": 4,
+    "name": "Gills"
+  },
+  {
+    "id": 5,
+    "name": "Ironskin"
+  },
+  {
+    "id": 6,
+    "name": "ManaRegeneration"
+  },
+  {
+    "id": 7,
+    "name": "MagicPower"
+  },
+  {
+    "id": 8,
+    "name": "Featherfall"
+  },
+  {
+    "id": 9,
+    "name": "Spelunker"
+  },
+  {
+    "id": 10,
+    "name": "Invisibility"
+  },
+  {
+    "id": 11,
+    "name": "Shine"
+  },
+  {
+    "id": 12,
+    "name": "NightOwl"
+  },
+  {
+    "id": 13,
+    "name": "Battle"
+  },
+  {
+    "id": 14,
+    "name": "Thorns"
+  },
+  {
+    "id": 15,
+    "name": "WaterWalking"
+  },
+  {
+    "id": 16,
+    "name": "Archery"
+  },
+  {
+    "id": 17,
+    "name": "Hunter"
+  },
+  {
+    "id": 18,
+    "name": "Gravitation"
+  },
+  {
+    "id": 19,
+    "name": "ShadowOrb"
+  },
+  {
+    "id": 20,
+    "name": "Poisoned"
+  },
+  {
+    "id": 21,
+    "name": "PotionSickness"
+  },
+  {
+    "id": 22,
+    "name": "Darkness"
+  },
+  {
+    "id": 23,
+    "name": "Cursed"
+  },
+  {
+    "id": 24,
+    "name": "OnFire"
+  },
+  {
+    "id": 25,
+    "name": "Tipsy"
+  },
+  {
+    "id": 26,
+    "name": "WellFed"
+  },
+  {
+    "id": 27,
+    "name": "FairyBlue"
+  },
+  {
+    "id": 28,
+    "name": "Werewolf"
+  },
+  {
+    "id": 29,
+    "name": "Clairvoyance"
+  },
+  {
+    "id": 30,
+    "name": "Bleeding"
+  },
+  {
+    "id": 31,
+    "name": "Confused"
+  },
+  {
+    "id": 32,
+    "name": "Slow"
+  },
+  {
+    "id": 33,
+    "name": "Weak"
+  },
+  {
+    "id": 34,
+    "name": "Merfolk"
+  },
+  {
+    "id": 35,
+    "name": "Silenced"
+  },
+  {
+    "id": 36,
+    "name": "BrokenArmor"
+  },
+  {
+    "id": 37,
+    "name": "Horrified"
+  },
+  {
+    "id": 38,
+    "name": "TheTongue"
+  },
+  {
+    "id": 39,
+    "name": "CursedInferno"
+  },
+  {
+    "id": 40,
+    "name": "PetBunny"
+  },
+  {
+    "id": 41,
+    "name": "BabyPenguin"
+  },
+  {
+    "id": 42,
+    "name": "PetTurtle"
+  },
+  {
+    "id": 43,
+    "name": "PaladinsShield"
+  },
+  {
+    "id": 44,
+    "name": "Frostburn"
+  },
+  {
+    "id": 45,
+    "name": "BabyEater"
+  },
+  {
+    "id": 46,
+    "name": "Chilled"
+  },
+  {
+    "id": 47,
+    "name": "Frozen"
+  },
+  {
+    "id": 48,
+    "name": "Honey"
+  },
+  {
+    "id": 49,
+    "name": "Pygmies"
+  },
+  {
+    "id": 50,
+    "name": "BabySkeletronHead"
+  },
+  {
+    "id": 51,
+    "name": "BabyHornet"
+  },
+  {
+    "id": 52,
+    "name": "TikiSpirit"
+  },
+  {
+    "id": 53,
+    "name": "PetLizard"
+  },
+  {
+    "id": 54,
+    "name": "PetParrot"
+  },
+  {
+    "id": 55,
+    "name": "BabyTruffle"
+  },
+  {
+    "id": 56,
+    "name": "PetSapling"
+  },
+  {
+    "id": 57,
+    "name": "Wisp"
+  },
+  {
+    "id": 58,
+    "name": "RapidHealing"
+  },
+  {
+    "id": 59,
+    "name": "ShadowDodge"
+  },
+  {
+    "id": 60,
+    "name": "LeafCrystal"
+  },
+  {
+    "id": 61,
+    "name": "BabyDinosaur"
+  },
+  {
+    "id": 62,
+    "name": "IceBarrier"
+  },
+  {
+    "id": 63,
+    "name": "Panic"
+  },
+  {
+    "id": 64,
+    "name": "BabySlime"
+  },
+  {
+    "id": 65,
+    "name": "EyeballSpring"
+  },
+  {
+    "id": 66,
+    "name": "BabySnowman"
+  },
+  {
+    "id": 67,
+    "name": "Burning"
+  },
+  {
+    "id": 68,
+    "name": "Suffocation"
+  },
+  {
+    "id": 69,
+    "name": "Ichor"
+  },
+  {
+    "id": 70,
+    "name": "Venom"
+  },
+  {
+    "id": 71,
+    "name": "WeaponImbueVenom"
+  },
+  {
+    "id": 72,
+    "name": "Midas"
+  },
+  {
+    "id": 73,
+    "name": "WeaponImbueCursedFlames"
+  },
+  {
+    "id": 74,
+    "name": "WeaponImbueFire"
+  },
+  {
+    "id": 75,
+    "name": "WeaponImbueGold"
+  },
+  {
+    "id": 76,
+    "name": "WeaponImbueIchor"
+  },
+  {
+    "id": 77,
+    "name": "WeaponImbueNanites"
+  },
+  {
+    "id": 78,
+    "name": "WeaponImbueConfetti"
+  },
+  {
+    "id": 79,
+    "name": "WeaponImbuePoison"
+  },
+  {
+    "id": 80,
+    "name": "Blackout"
+  },
+  {
+    "id": 81,
+    "name": "PetSpider"
+  },
+  {
+    "id": 82,
+    "name": "Squashling"
+  },
+  {
+    "id": 83,
+    "name": "Ravens"
+  },
+  {
+    "id": 84,
+    "name": "BlackCat"
+  },
+  {
+    "id": 85,
+    "name": "CursedSapling"
+  },
+  {
+    "id": 86,
+    "name": "WaterCandle"
+  },
+  {
+    "id": 87,
+    "name": "Campfire"
+  },
+  {
+    "id": 88,
+    "name": "ChaosState"
+  },
+  {
+    "id": 89,
+    "name": "HeartLamp"
+  },
+  {
+    "id": 90,
+    "name": "Rudolph"
+  },
+  {
+    "id": 91,
+    "name": "Puppy"
+  },
+  {
+    "id": 92,
+    "name": "BabyGrinch"
+  },
+  {
+    "id": 93,
+    "name": "AmmoBox"
+  },
+  {
+    "id": 94,
+    "name": "ManaSickness"
+  },
+  {
+    "id": 95,
+    "name": "BeetleEndurance1"
+  },
+  {
+    "id": 96,
+    "name": "BeetleEndurance2"
+  },
+  {
+    "id": 97,
+    "name": "BeetleEndurance3"
+  },
+  {
+    "id": 98,
+    "name": "BeetleMight1"
+  },
+  {
+    "id": 99,
+    "name": "BeetleMight2"
+  },
+  {
+    "id": 100,
+    "name": "BeetleMight3"
+  },
+  {
+    "id": 101,
+    "name": "FairyRed"
+  },
+  {
+    "id": 102,
+    "name": "FairyGreen"
+  },
+  {
+    "id": 103,
+    "name": "Wet"
+  },
+  {
+    "id": 104,
+    "name": "Mining"
+  },
+  {
+    "id": 105,
+    "name": "Heartreach"
+  },
+  {
+    "id": 106,
+    "name": "Calm"
+  },
+  {
+    "id": 107,
+    "name": "Builder"
+  },
+  {
+    "id": 108,
+    "name": "Titan"
+  },
+  {
+    "id": 109,
+    "name": "Flipper"
+  },
+  {
+    "id": 110,
+    "name": "Summoning"
+  },
+  {
+    "id": 111,
+    "name": "Dangersense"
+  },
+  {
+    "id": 112,
+    "name": "AmmoReservation"
+  },
+  {
+    "id": 113,
+    "name": "Lifeforce"
+  },
+  {
+    "id": 114,
+    "name": "Endurance"
+  },
+  {
+    "id": 115,
+    "name": "Rage"
+  },
+  {
+    "id": 116,
+    "name": "Inferno"
+  },
+  {
+    "id": 117,
+    "name": "Wrath"
+  },
+  {
+    "id": 118,
+    "name": "Minecart"
+  },
+  {
+    "id": 119,
+    "name": "Lovestruck"
+  },
+  {
+    "id": 120,
+    "name": "Stinky"
+  },
+  {
+    "id": 121,
+    "name": "Fishing"
+  },
+  {
+    "id": 122,
+    "name": "Sonar"
+  },
+  {
+    "id": 123,
+    "name": "Crate"
+  },
+  {
+    "id": 124,
+    "name": "Warmth"
+  },
+  {
+    "id": 125,
+    "name": "HornetMinion"
+  },
+  {
+    "id": 126,
+    "name": "ImpMinion"
+  },
+  {
+    "id": 127,
+    "name": "ZephyrFish"
+  },
+  {
+    "id": 128,
+    "name": "BunnyMount"
+  },
+  {
+    "id": 129,
+    "name": "PigronMount"
+  },
+  {
+    "id": 130,
+    "name": "SlimeMount"
+  },
+  {
+    "id": 131,
+    "name": "TurtleMount"
+  },
+  {
+    "id": 132,
+    "name": "BeeMount"
+  },
+  {
+    "id": 133,
+    "name": "SpiderMinion"
+  },
+  {
+    "id": 134,
+    "name": "TwinEyesMinion"
+  },
+  {
+    "id": 135,
+    "name": "PirateMinion"
+  },
+  {
+    "id": 136,
+    "name": "MiniMinotaur"
+  },
+  {
+    "id": 137,
+    "name": "Slimed"
+  },
+  {
+    "id": 138,
+    "name": "MinecartLegacyUnused"
+  },
+  {
+    "id": 139,
+    "name": "SharknadoMinion"
+  },
+  {
+    "id": 140,
+    "name": "UFOMinion"
+  },
+  {
+    "id": 141,
+    "name": "UFOMount"
+  },
+  {
+    "id": 142,
+    "name": "DrillMount"
+  },
+  {
+    "id": 143,
+    "name": "ScutlixMount"
+  },
+  {
+    "id": 144,
+    "name": "Electrified"
+  },
+  {
+    "id": 145,
+    "name": "MoonLeech"
+  },
+  {
+    "id": 146,
+    "name": "Sunflower"
+  },
+  {
+    "id": 147,
+    "name": "MonsterBanner"
+  },
+  {
+    "id": 148,
+    "name": "Rabies"
+  },
+  {
+    "id": 149,
+    "name": "Webbed"
+  },
+  {
+    "id": 150,
+    "name": "Bewitched"
+  },
+  {
+    "id": 151,
+    "name": "SoulDrain"
+  },
+  {
+    "id": 152,
+    "name": "MagicLantern"
+  },
+  {
+    "id": 153,
+    "name": "ShadowFlame"
+  },
+  {
+    "id": 154,
+    "name": "BabyFaceMonster"
+  },
+  {
+    "id": 155,
+    "name": "CrimsonHeart"
+  },
+  {
+    "id": 156,
+    "name": "Stoned"
+  },
+  {
+    "id": 157,
+    "name": "PeaceCandle"
+  },
+  {
+    "id": 158,
+    "name": "StarInBottle"
+  },
+  {
+    "id": 159,
+    "name": "Sharpened"
+  },
+  {
+    "id": 160,
+    "name": "Dazed"
+  },
+  {
+    "id": 161,
+    "name": "DeadlySphere"
+  },
+  {
+    "id": 162,
+    "name": "UnicornMount"
+  },
+  {
+    "id": 163,
+    "name": "Obstructed"
+  },
+  {
+    "id": 164,
+    "name": "VortexDebuff"
+  },
+  {
+    "id": 165,
+    "name": "DryadsWard"
+  },
+  {
+    "id": 166,
+    "name": "MinecartMech"
+  },
+  {
+    "id": 167,
+    "name": "MinecartMechLegacyUnused"
+  },
+  {
+    "id": 168,
+    "name": "CuteFishronMount"
+  },
+  {
+    "id": 169,
+    "name": "BoneJavelin"
+  },
+  {
+    "id": 170,
+    "name": "SolarShield1"
+  },
+  {
+    "id": 171,
+    "name": "SolarShield2"
+  },
+  {
+    "id": 172,
+    "name": "SolarShield3"
+  },
+  {
+    "id": 173,
+    "name": "NebulaUpLife1"
+  },
+  {
+    "id": 174,
+    "name": "NebulaUpLife2"
+  },
+  {
+    "id": 175,
+    "name": "NebulaUpLife3"
+  },
+  {
+    "id": 176,
+    "name": "NebulaUpMana1"
+  },
+  {
+    "id": 177,
+    "name": "NebulaUpMana2"
+  },
+  {
+    "id": 178,
+    "name": "NebulaUpMana3"
+  },
+  {
+    "id": 179,
+    "name": "NebulaUpDmg1"
+  },
+  {
+    "id": 180,
+    "name": "NebulaUpDmg2"
+  },
+  {
+    "id": 181,
+    "name": "NebulaUpDmg3"
+  },
+  {
+    "id": 182,
+    "name": "StardustMinion"
+  },
+  {
+    "id": 183,
+    "name": "StardustMinionBleed"
+  },
+  {
+    "id": 184,
+    "name": "MinecartWood"
+  },
+  {
+    "id": 185,
+    "name": "MinecartWoodLegacyUnused"
+  },
+  {
+    "id": 186,
+    "name": "DryadsWardDebuff"
+  },
+  {
+    "id": 187,
+    "name": "StardustGuardianMinion"
+  },
+  {
+    "id": 188,
+    "name": "StardustDragonMinion"
+  },
+  {
+    "id": 189,
+    "name": "Daybreak"
+  },
+  {
+    "id": 190,
+    "name": "SuspiciousTentacle"
+  },
+  {
+    "id": 191,
+    "name": "CompanionCube"
+  },
+  {
+    "id": 192,
+    "name": "SugarRush"
+  },
+  {
+    "id": 193,
+    "name": "BasiliskMount"
+  },
+  {
+    "id": 194,
+    "name": "WindPushed"
+  },
+  {
+    "id": 195,
+    "name": "WitheredArmor"
+  },
+  {
+    "id": 196,
+    "name": "WitheredWeapon"
+  },
+  {
+    "id": 197,
+    "name": "OgreSpit"
+  },
+  {
+    "id": 198,
+    "name": "ParryDamageBuff"
+  },
+  {
+    "id": 199,
+    "name": "NoBuilding"
+  },
+  {
+    "id": 200,
+    "name": "PetDD2Gato"
+  },
+  {
+    "id": 201,
+    "name": "PetDD2Ghost"
+  },
+  {
+    "id": 202,
+    "name": "PetDD2Dragon"
+  },
+  {
+    "id": 203,
+    "name": "BetsysCurse"
+  },
+  {
+    "id": 204,
+    "name": "Oiled"
+  },
+  {
+    "id": 205,
+    "name": "BallistaPanic"
+  },
+  {
+    "id": 206,
+    "name": "WellFed2"
+  },
+  {
+    "id": 207,
+    "name": "WellFed3"
+  },
+  {
+    "id": 208,
+    "name": "DesertMinecart"
+  },
+  {
+    "id": 209,
+    "name": "DesertMinecartLegacyUnused"
+  },
+  {
+    "id": 210,
+    "name": "FishMinecart"
+  },
+  {
+    "id": 211,
+    "name": "FishMinecartLegacyUnused"
+  },
+  {
+    "id": 212,
+    "name": "GolfCartMount"
+  },
+  {
+    "id": 213,
+    "name": "BatOfLight"
+  },
+  {
+    "id": 214,
+    "name": "VampireFrog"
+  },
+  {
+    "id": 215,
+    "name": "CatBast"
+  },
+  {
+    "id": 216,
+    "name": "BabyBird"
+  },
+  {
+    "id": 217,
+    "name": "UpbeatStar"
+  },
+  {
+    "id": 218,
+    "name": "SugarGlider"
+  },
+  {
+    "id": 219,
+    "name": "SharkPup"
+  },
+  {
+    "id": 220,
+    "name": "BeeMinecart"
+  },
+  {
+    "id": 221,
+    "name": "BeeMinecartLegacyUnused"
+  },
+  {
+    "id": 222,
+    "name": "LadybugMinecart"
+  },
+  {
+    "id": 223,
+    "name": "LadybugMinecartLegacyUnused"
+  },
+  {
+    "id": 224,
+    "name": "PigronMinecart"
+  },
+  {
+    "id": 225,
+    "name": "PigronMinecartLegacyUnused"
+  },
+  {
+    "id": 226,
+    "name": "SunflowerMinecart"
+  },
+  {
+    "id": 227,
+    "name": "SunflowerMinecartLegacyUnused"
+  },
+  {
+    "id": 228,
+    "name": "HellMinecart"
+  },
+  {
+    "id": 229,
+    "name": "HellMinecartLegacyUnused"
+  },
+  {
+    "id": 230,
+    "name": "WitchBroom"
+  },
+  {
+    "id": 231,
+    "name": "ShroomMinecart"
+  },
+  {
+    "id": 232,
+    "name": "ShroomMinecartLegacyUnused"
+  },
+  {
+    "id": 233,
+    "name": "AmethystMinecart"
+  },
+  {
+    "id": 234,
+    "name": "AmethystMinecartLegacyUnused"
+  },
+  {
+    "id": 235,
+    "name": "TopazMinecart"
+  },
+  {
+    "id": 236,
+    "name": "TopazMinecartLegacyUnused"
+  },
+  {
+    "id": 237,
+    "name": "SapphireMinecart"
+  },
+  {
+    "id": 238,
+    "name": "SapphireMinecartLegacyUnused"
+  },
+  {
+    "id": 239,
+    "name": "EmeraldMinecart"
+  },
+  {
+    "id": 240,
+    "name": "EmeraldMinecartLegacyUnused"
+  },
+  {
+    "id": 241,
+    "name": "RubyMinecart"
+  },
+  {
+    "id": 242,
+    "name": "RubyMinecartLegacyUnused"
+  },
+  {
+    "id": 243,
+    "name": "DiamondMinecart"
+  },
+  {
+    "id": 244,
+    "name": "DiamondMinecartLegacyUnused"
+  },
+  {
+    "id": 245,
+    "name": "AmberMinecart"
+  },
+  {
+    "id": 246,
+    "name": "AmberMinecartLegacyUnused"
+  },
+  {
+    "id": 247,
+    "name": "BeetleMinecart"
+  },
+  {
+    "id": 248,
+    "name": "BeetleMinecartLegacyUnused"
+  },
+  {
+    "id": 249,
+    "name": "MeowmereMinecart"
+  },
+  {
+    "id": 250,
+    "name": "MeowmereMinecartLegacyUnused"
+  },
+  {
+    "id": 251,
+    "name": "PartyMinecart"
+  },
+  {
+    "id": 252,
+    "name": "PartyMinecartLegacyUnused"
+  },
+  {
+    "id": 253,
+    "name": "PirateMinecart"
+  },
+  {
+    "id": 254,
+    "name": "PirateMinecartLegacyUnused"
+  },
+  {
+    "id": 255,
+    "name": "SteampunkMinecart"
+  },
+  {
+    "id": 256,
+    "name": "SteampunkMinecartLegacyUnused"
+  },
+  {
+    "id": 257,
+    "name": "Lucky"
+  },
+  {
+    "id": 258,
+    "name": "LilHarpy"
+  },
+  {
+    "id": 259,
+    "name": "FennecFox"
+  },
+  {
+    "id": 260,
+    "name": "GlitteryButterfly"
+  },
+  {
+    "id": 261,
+    "name": "BabyImp"
+  },
+  {
+    "id": 262,
+    "name": "BabyRedPanda"
+  },
+  {
+    "id": 263,
+    "name": "StormTiger"
+  },
+  {
+    "id": 264,
+    "name": "Plantero"
+  },
+  {
+    "id": 265,
+    "name": "Flamingo"
+  },
+  {
+    "id": 266,
+    "name": "DynamiteKitten"
+  },
+  {
+    "id": 267,
+    "name": "BabyWerewolf"
+  },
+  {
+    "id": 268,
+    "name": "ShadowMimic"
+  },
+  {
+    "id": 269,
+    "name": "CoffinMinecart"
+  },
+  {
+    "id": 270,
+    "name": "CoffinMinecartLegacyUnused"
+  },
+  {
+    "id": 271,
+    "name": "Smolstar"
+  },
+  {
+    "id": 272,
+    "name": "DiggingMoleMinecart"
+  },
+  {
+    "id": 273,
+    "name": "DiggingMoleMinecartLegacyUnused"
+  },
+  {
+    "id": 274,
+    "name": "VoltBunny"
+  },
+  {
+    "id": 275,
+    "name": "PaintedHorseMount"
+  },
+  {
+    "id": 276,
+    "name": "MajesticHorseMount"
+  },
+  {
+    "id": 277,
+    "name": "DarkHorseMount"
+  },
+  {
+    "id": 278,
+    "name": "PogoStickMount"
+  },
+  {
+    "id": 279,
+    "name": "PirateShipMount"
+  },
+  {
+    "id": 280,
+    "name": "SpookyWoodMount"
+  },
+  {
+    "id": 281,
+    "name": "SantankMount"
+  },
+  {
+    "id": 282,
+    "name": "WallOfFleshGoatMount"
+  },
+  {
+    "id": 283,
+    "name": "DarkMageBookMount"
+  },
+  {
+    "id": 284,
+    "name": "KingSlimePet"
+  },
+  {
+    "id": 285,
+    "name": "EyeOfCthulhuPet"
+  },
+  {
+    "id": 286,
+    "name": "EaterOfWorldsPet"
+  },
+  {
+    "id": 287,
+    "name": "BrainOfCthulhuPet"
+  },
+  {
+    "id": 288,
+    "name": "SkeletronPet"
+  },
+  {
+    "id": 289,
+    "name": "QueenBeePet"
+  },
+  {
+    "id": 290,
+    "name": "DestroyerPet"
+  },
+  {
+    "id": 291,
+    "name": "TwinsPet"
+  },
+  {
+    "id": 292,
+    "name": "SkeletronPrimePet"
+  },
+  {
+    "id": 293,
+    "name": "PlanteraPet"
+  },
+  {
+    "id": 294,
+    "name": "GolemPet"
+  },
+  {
+    "id": 295,
+    "name": "DukeFishronPet"
+  },
+  {
+    "id": 296,
+    "name": "LunaticCultistPet"
+  },
+  {
+    "id": 297,
+    "name": "MoonLordPet"
+  },
+  {
+    "id": 298,
+    "name": "FairyQueenPet"
+  },
+  {
+    "id": 299,
+    "name": "PumpkingPet"
+  },
+  {
+    "id": 300,
+    "name": "EverscreamPet"
+  },
+  {
+    "id": 301,
+    "name": "IceQueenPet"
+  },
+  {
+    "id": 302,
+    "name": "MartianPet"
+  },
+  {
+    "id": 303,
+    "name": "DD2OgrePet"
+  },
+  {
+    "id": 304,
+    "name": "DD2BetsyPet"
+  },
+  {
+    "id": 305,
+    "name": "LavaSharkMount"
+  },
+  {
+    "id": 306,
+    "name": "TitaniumStorm"
+  },
+  {
+    "id": 307,
+    "name": "BlandWhipEnemyDebuff"
+  },
+  {
+    "id": 308,
+    "name": "SwordWhipPlayerBuff"
+  },
+  {
+    "id": 309,
+    "name": "SwordWhipNPCDebuff"
+  },
+  {
+    "id": 310,
+    "name": "ScytheWhipEnemyDebuff"
+  },
+  {
+    "id": 311,
+    "name": "ScytheWhipPlayerBuff"
+  },
+  {
+    "id": 312,
+    "name": "CoolWhipPlayerBuff"
+  },
+  {
+    "id": 313,
+    "name": "FlameWhipEnemyDebuff"
+  },
+  {
+    "id": 314,
+    "name": "ThornWhipPlayerBuff"
+  },
+  {
+    "id": 315,
+    "name": "ThornWhipNPCDebuff"
+  },
+  {
+    "id": 316,
+    "name": "RainbowWhipNPCDebuff"
+  },
+  {
+    "id": 317,
+    "name": "QueenSlimePet"
+  },
+  {
+    "id": 318,
+    "name": "QueenSlimeMount"
+  },
+  {
+    "id": 319,
+    "name": "MaceWhipNPCDebuff"
+  },
+  {
+    "id": 320,
+    "name": "GelBalloonBuff"
+  },
+  {
+    "id": 321,
+    "name": "BrainOfConfusionBuff"
+  },
+  {
+    "id": 322,
+    "name": "EmpressBlade"
+  },
+  {
+    "id": 323,
+    "name": "OnFire3"
+  },
+  {
+    "id": 324,
+    "name": "Frostburn2"
+  },
+  {
+    "id": 325,
+    "name": "FlinxMinion"
+  },
+  {
+    "id": 326,
+    "name": "BoneWhipNPCDebuff"
+  },
+  {
+    "id": 327,
+    "name": "BerniePet"
+  },
+  {
+    "id": 328,
+    "name": "GlommerPet"
+  },
+  {
+    "id": 329,
+    "name": "DeerclopsPet"
+  },
+  {
+    "id": 330,
+    "name": "PigPet"
+  },
+  {
+    "id": 331,
+    "name": "ChesterPet"
+  },
+  {
+    "id": 332,
+    "name": "NeutralHunger"
+  },
+  {
+    "id": 333,
+    "name": "Hunger"
+  },
+  {
+    "id": 334,
+    "name": "Starving"
+  },
+  {
+    "id": 335,
+    "name": "AbigailMinion"
+  },
+  {
+    "id": 336,
+    "name": "HeartyMeal"
+  },
+  {
+    "id": 337,
+    "name": "TentacleSpike"
+  },
+  {
+    "id": 338,
+    "name": "FartMinecart"
+  },
+  {
+    "id": 339,
+    "name": "FartMinecartLegacyUnused"
+  },
+  {
+    "id": 340,
+    "name": "CoolWhipNPCDebuff"
+  },
+  {
+    "id": 341,
+    "name": "DualSlimePet"
+  },
+  {
+    "id": 342,
+    "name": "WolfMount"
+  },
+  {
+    "id": 343,
+    "name": "BiomeSight"
+  },
+  {
+    "id": 344,
+    "name": "BloodButcherer"
+  },
+  {
+    "id": 345,
+    "name": "JunimoPet"
+  },
+  {
+    "id": 346,
+    "name": "TerraFartMinecart"
+  },
+  {
+    "id": 347,
+    "name": "TerraFartMinecartLegacyUnused"
+  },
+  {
+    "id": 348,
+    "name": "WarTable"
+  },
+  {
+    "id": 349,
+    "name": "BlueChickenPet"
+  },
+  {
+    "id": 350,
+    "name": "ShadowCandle"
+  },
+  {
+    "id": 351,
+    "name": "Spiffo"
+  },
+  {
+    "id": 352,
+    "name": "CavelingGardener"
+  },
+  {
+    "id": 353,
+    "name": "Shimmer"
+  },
+  {
+    "id": 354,
+    "name": "DirtiestBlock"
+  },
+  {
+    "id": 355,
+    "name": "DeadCellsMushroomBoiMinion"
+  },
+  {
+    "id": 356,
+    "name": "DeadCellsSwarmBiter"
+  },
+  {
+    "id": 357,
+    "name": "CobWhipNPCDebuff"
+  },
+  {
+    "id": 358,
+    "name": "CorruptWhipNPCDebuff"
+  },
+  {
+    "id": 359,
+    "name": "CrimsonWhipNPCDebuff"
+  },
+  {
+    "id": 360,
+    "name": "MeteorWhipNPCDebuff"
+  },
+  {
+    "id": 361,
+    "name": "FlowerWhipNPCDebuff"
+  },
+  {
+    "id": 362,
+    "name": "EelWhipNPCDebuff"
+  },
+  {
+    "id": 363,
+    "name": "ConstellationWhipNPCDebuff"
+  },
+  {
+    "id": 364,
+    "name": "MoonLordWhipNPCDebuff"
+  },
+  {
+    "id": 365,
+    "name": "CobWhipPlayerBuff"
+  },
+  {
+    "id": 366,
+    "name": "DeadCellsPotionStation"
+  },
+  {
+    "id": 367,
+    "name": "FlowerWhipNPCDebuffProc"
+  },
+  {
+    "id": 368,
+    "name": "MoonLordWhipNPCDebuffProc"
+  },
+  {
+    "id": 369,
+    "name": "MeteorWhipNPCDebuffProc"
+  },
+  {
+    "id": 370,
+    "name": "VelociraptorMount"
+  },
+  {
+    "id": 371,
+    "name": "Pufferfish"
+  },
+  {
+    "id": 372,
+    "name": "AxeFairyPet"
+  },
+  {
+    "id": 373,
+    "name": "BoulderPet"
+  },
+  {
+    "id": 374,
+    "name": "RatMount"
+  },
+  {
+    "id": 375,
+    "name": "Hemorrhage"
+  },
+  {
+    "id": 376,
+    "name": "TorchGodPotion"
+  },
+  {
+    "id": 377,
+    "name": "BatMount"
+  },
+  {
+    "id": 378,
+    "name": "RollerSkatesMount"
+  },
+  {
+    "id": 379,
+    "name": "RollerSkatesGreenMount"
+  },
+  {
+    "id": 380,
+    "name": "RollerSkatesWhiteMount"
+  },
+  {
+    "id": 381,
+    "name": "RollerSkatesPinkMount"
+  },
+  {
+    "id": 382,
+    "name": "RainbowBoulderPet"
+  },
+  {
+    "id": 383,
+    "name": "Kite"
+  },
+  {
+    "id": 384,
+    "name": "PixieMount"
+  },
+  {
+    "id": 385,
+    "name": "PalworldMinionCattiva"
+  },
+  {
+    "id": 386,
+    "name": "PalworldMinionFoxsparks"
+  },
+  {
+    "id": 387,
+    "name": "PalworldPetChillet"
+  },
+  {
+    "id": 388,
+    "name": "PalworldPetChilletIgnis"
+  },
+  {
+    "id": 389,
+    "name": "PalworldMinionTrustyCattiva"
+  },
+  {
+    "id": 390,
+    "name": "PalworldMinionTrustyFoxsparks"
+  },
+  {
+    "id": 391,
+    "name": "PalworldMountTrustyChillet"
+  },
+  {
+    "id": 392,
+    "name": "PalworldMountTrustyChilletIgnis"
+  },
+  {
+    "id": 393,
+    "name": "ClayPotMinion"
+  },
+  {
+    "id": 394,
+    "name": "ForbiddenMinion"
+  },
+  {
+    "id": 395,
+    "name": "PotentAcid"
+  },
+  {
+    "id": 396,
+    "name": "ManaHeat"
+  },
+  {
+    "id": 397,
+    "name": "ChlorophyteSpore"
+  },
+  {
+    "id": 398,
+    "name": "AcceleratePoisons"
+  },
+  {
+    "id": 399,
+    "name": "BlueLightning"
+  },
+  {
+    "id": 400,
+    "name": "RedLightning"
+  }
+]
